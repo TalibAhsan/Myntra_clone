@@ -1,94 +1,41 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <title>Myntra Functional Clone</title>
-    <link rel="stylesheet" href="css/index.css">
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NOVA — Everyday, elevated</title>
+  <link rel="stylesheet" href="css/index.css">
 </head>
 <body>
-    <header>
-        <div class="logo_container">
-            <a href="#"><img class="myntra_home" src="images/myntra_logo.webp" alt="Myntra Home"></a>
-        </div>
-        <nav class="nav_bar">
-            <a href="#">Men</a>
-            <a href="#">Women</a>
-            <a href="#">Kids</a>
-            <a href="#">Home & Living</a>
-            <a href="#">Beauty</a>
-            <a href="#">Studio <sup>New</sup></a>
-        </nav>
-        <div class="search_bar">
-            <span class="material-symbols-outlined search_icon">search</span>
-            <input class="search_input" placeholder="Search for products, brands and more">
-        </div>
-        <div class="action_bar">
-            <div class="action_container">
-                <span class="material-symbols-outlined action_icon">person</span>
-                <span class="action_name">Profile</span>
-            </div>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="NOVA home"><span>NOVA</span><small>CURATED GOODS</small></a>
+    <nav class="nav-bar" aria-label="Main navigation">
+      <a class="active" href="#shop">Shop</a><a href="#new">New in</a><a href="#stories">Stories</a><a href="#about">About</a>
+    </nav>
+    <div class="header-tools">
+      <label class="search-bar"><span aria-hidden="true">⌕</span><input class="search-input" type="search" placeholder="Search the collection" aria-label="Search products"></label>
+      <button class="icon-button" id="wishlistButton" aria-label="View wishlist">♡<span class="wishlist-count">0</span></button>
+      <a class="bag-link" href="pages/bag.html" aria-label="Open bag">Bag <span class="bag-item-count">0</span></a>
+    </div>
+  </header>
 
-            <div class="action_container">
-                <span class="material-symbols-outlined action_icon">favorite</span>
-                <span class="action_name">Wishlist</span>
-            </div>
+  <main id="shop">
+    <section class="hero">
+      <div class="hero-copy"><p class="eyebrow">THE DAILY EDIT / 06</p><h1>Good things,<br><em>well chosen.</em></h1><p class="hero-text">A considered collection of pieces made for moving through your day with a little more ease.</p><a class="primary-link" href="#collection">Explore the edit <span>↗</span></a></div>
+      <div class="hero-art"><span class="art-note">N / 01</span><span class="art-circle">N</span><div class="art-card"><strong>NEW<br>RHYTHMS</strong><span>SS / 24</span></div></div>
+    </section>
 
-            <a class="action_container" href="pages/bag.html">
-                <span class="material-symbols-outlined action_icon">shopping_bag</span>
-                <span class="action_name">Bag</span>
-                <span class="bag-item-count">0</span>
-            </a>
-        </div>
-    </header>
-    <main>
-        <div class="items-container">
-        </div>
-    </main>
-    <footer>
-        <div class="footer_container">
-            <div class="footer_column">
-                <h3>ONLINE SHOPPING</h3>
+    <section class="collection" id="collection">
+      <div class="section-heading"><div><p class="eyebrow">CURATED FOR YOU</p><h2>Fresh arrivals</h2></div><p class="collection-note">Thoughtful details, easy silhouettes<br>and pieces worth keeping.</p></div>
+      <div class="filter-row" role="group" aria-label="Filter products"><button class="filter-button selected" data-category="all">All pieces</button><button class="filter-button" data-category="women">For her</button><button class="filter-button" data-category="men">For him</button><button class="filter-button" data-category="accessories">Accessories</button></div>
+      <div class="items-container" id="itemsContainer"></div>
+      <p class="empty-state" hidden>No pieces match that search. Try another word.</p>
+    </section>
+  </main>
 
-                <a href="#">Men</a>
-                <a href="#">Women</a>
-                <a href="#">Kids</a>
-                <a href="#">Home & Living</a>
-                <a href="#">Beauty</a>
-                <a href="#">Gift Card</a>
-                <a href="#">Myntra Insider</a>
-            </div>
-
-            <div class="footer_column">
-                <h3>ONLINE SHOPPING</h3>
-
-                <a href="#">Men</a>
-                <a href="#">Women</a>
-                <a href="#">Kids</a>
-                <a href="#">Home & Living</a>
-                <a href="#">Beauty</a>
-                <a href="#">Gift Card</a>
-                <a href="#">Myntra Insider</a>
-            </div>
-
-            <div class="footer_column">
-                <h3>ONLINE SHOPPING</h3>
-
-                <a href="#">Men</a>
-                <a href="#">Women</a>
-                <a href="#">Kids</a>
-                <a href="#">Home & Living</a>
-                <a href="#">Beauty</a>
-                <a href="#">Gift Card</a>
-                <a href="#">Myntra Insider</a>
-            </div>
-        </div>
-        <hr>
-
-        <div class="copyright">
-            © 2023 www.myntra.com. All rights reserved.
-        </div>
-    </footer>
-    <script src="data/items.js"></script>
-    <script src="scripts/index.js"></script>
+  <section class="newsletter" id="stories"><div><p class="eyebrow">A NOTE FROM NOVA</p><h2>Small updates.<br>Good energy.</h2></div><form id="newsletterForm"><label for="email">Join our monthly edit</label><div class="email-field"><input id="email" type="email" placeholder="Your email address" required><button type="submit">Sign me up ↗</button></div><p class="form-message" aria-live="polite"></p></form></section>
+  <footer><a class="brand footer-brand" href="index.html"><span>NOVA</span><small>CURATED GOODS</small></a><div class="footer-links"><a href="#shop">Shop</a><a href="#new">New in</a><a href="#stories">Journal</a><a href="#about">Contact</a></div><p>© 2026 Nova Goods Co.</p></footer>
+  <div class="toast" role="status" aria-live="polite"></div>
+  <script src="data/items.js"></script><script src="scripts/index.js"></script>
 </body>
 </html>

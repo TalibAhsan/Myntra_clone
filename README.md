@@ -1,39 +1,11 @@
-# Myntra Functional Clone
+# NOVA — Curated Goods
 
-A front-end e-commerce clone inspired by Myntra. It displays a product catalogue and provides a functional shopping bag backed by browser local storage.
+A small, original front-end storefront built with HTML, CSS and vanilla JavaScript. It includes:
 
-## Features
+- Responsive editorial storefront UI
+- Product search and category filters
+- Wishlist and bag state saved in `localStorage`
+- Bag summary with discounts, delivery fee and checkout action
+- Newsletter sign-up feedback
 
-- Responsive product catalogue with pricing and ratings
-- Add products to the shopping bag
-- Bag item count in the header
-- Persistent bag contents using `localStorage`
-- Order summary with item removal support
-
-## Tech Stack
-
-- HTML
-- CSS
-- Vanilla JavaScript
-
-## Run Locally
-
-1. Clone the repository.
-2. Open `index.html` in a modern web browser.
-
-No build step or package installation is required.
-
-## Project Structure
-
-```
-├── css/          # Page styling
-├── data/         # Product catalogue data
-├── images/       # Product and brand images
-├── pages/        # Shopping bag page
-├── scripts/      # Site behaviour
-└── index.html    # Home page
-```
-
-## Disclaimer
-
-This project is for learning and demonstration purposes only. Myntra trademarks and visual references belong to their respective owners.
+Open `index.html` in a browser to explore the storefront. No build step is required.
